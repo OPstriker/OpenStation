@@ -18,7 +18,7 @@ ARG VITE_API_URL=
 RUN bun run build
 
 
-FROM python:3.14
+FROM python:3.15
 
 ENV PYTHONUNBUFFERED=1
 
